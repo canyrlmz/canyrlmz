@@ -5,7 +5,7 @@ I build full-stack products end to end and work on applied ML/LLM systems.
 
 - 🚀 Running **[KatipArena](https://katiparena.com)** in production: an exam-prep platform I designed, built and operate on my own.
 - 🎓 MSc research: routing disaster-related social media messages through an ML classifier and a small open-weight LLM to catch urgent needs the classifier misses.
-- 🤝 Open to junior / new-grad software engineering roles.
+- 🤝 Open to junior / new-grad software engineering roles. Reach me on [LinkedIn](https://www.linkedin.com/in/sevketcanyorulmaz).
 
 ---
 
